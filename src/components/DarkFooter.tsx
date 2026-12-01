@@ -35,8 +35,8 @@ export function DarkFooter() {
             <li><Link href="/lists">Provider and facility lists</Link></li>
             <li><Link href="/systems">Health systems</Link></li>
             <li><Link href="/idn-data">IDN intelligence</Link></li>
-            <li><a href="#">PBMs &amp; payer relationships</a></li>
-            <li><a href="#">MCP for AI assistants</a></li>
+            <li><Link href="/pbm-data">PBMs &amp; payer relationships</Link></li>
+            <li><Link href="/mcp">MCP for AI assistants</Link></li>
           </ul></div>
           <div className="ft-col"><h2><i className="ph-duotone ph-files" />Documents</h2><ul>
             <li><Link href="/docs/api">API reference</Link></li>
@@ -48,8 +48,8 @@ export function DarkFooter() {
           </ul></div>
           <div className="ft-col"><h2><i className="ph-duotone ph-stethoscope" />By profession</h2><ul>
             <li><Link href="/physicians">Physicians</Link></li>
-            <li><Link href="/healthcare-professionals">Nurses &amp; NPs</Link></li>
-            <li><a href="#">NPs &amp; PAs</a></li>
+            <li><Link href="/nurses">Nurses</Link></li>
+            <li><Link href="/nps-pas">NPs &amp; PAs</Link></li>
             <li><Link href="/dentists">Dentists</Link></li>
             <li><Link href="/mental-health-providers">Mental health</Link></li>
             <li><a href="#">Pharmacists</a></li>
