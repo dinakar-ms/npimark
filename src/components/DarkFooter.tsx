@@ -25,7 +25,7 @@ export function DarkFooter() {
           <div className="ft-facts">
             <div className="ft-fact"><i className="ph-duotone ph-database" /><span><b>9,539,757</b>provider records</span></div>
             <div className="ft-fact"><i className="ph-duotone ph-arrows-clockwise" /><span><b>Weekly</b>refresh, dated per field</span></div>
-            <a className="ft-status" href="#"><i />All systems operational</a>
+            <Link className="ft-status" href="/status"><i />All systems operational</Link>
           </div>
         </div>
         <nav className="ft-grid" aria-label="Footer">
@@ -40,11 +40,11 @@ export function DarkFooter() {
           </ul></div>
           <div className="ft-col"><h2><i className="ph-duotone ph-files" />Documents</h2><ul>
             <li><Link href="/docs/api">API reference</Link></li>
-            <li><Link href="/docs/api">Field reference</Link></li>
+            <li><Link href="/fields">Field reference</Link></li>
             <li><Link href="/data">What is in the data</Link></li>
-            <li><a href="#">Measured deliverability</a></li>
+            <li><Link href="/data/deliverability">Measured deliverability</Link></li>
             <li><Link href="/glossary">Specialty glossary</Link></li>
-            <li><a href="#">Mobile app</a></li>
+            <li><Link href="/mobile-app">Mobile app</Link></li>
           </ul></div>
           <div className="ft-col"><h2><i className="ph-duotone ph-stethoscope" />By profession</h2><ul>
             <li><Link href="/physicians">Physicians</Link></li>
@@ -52,29 +52,29 @@ export function DarkFooter() {
             <li><Link href="/nps-pas">NPs &amp; PAs</Link></li>
             <li><Link href="/dentists">Dentists</Link></li>
             <li><Link href="/mental-health-providers">Mental health</Link></li>
-            <li><a href="#">Pharmacists</a></li>
-            <li><a href="#">PT, OT &amp; speech</a></li>
-            <li><a href="#">Eye care</a></li>
-            <li><a href="#">Chiropractors</a></li>
-            <li><a href="#">Podiatrists</a></li>
-            <li><a href="#">All professions</a></li>
+            <li><Link href="/pharmacists">Pharmacists</Link></li>
+            <li><Link href="/physical-occupational-therapists">PT, OT &amp; speech</Link></li>
+            <li><Link href="/optometrists-ophthalmologists">Eye care</Link></li>
+            <li><Link href="/chiropractors">Chiropractors</Link></li>
+            <li><Link href="/podiatrists">Podiatrists</Link></li>
+            <li><Link href="/healthcare-professionals">All professions</Link></li>
           </ul></div>
           <div className="ft-col"><h2><i className="ph-duotone ph-buildings" />Company</h2><ul>
             <li><Link href="/about">About</Link></li>
-            <li><a href="#">Contact</a></li>
+            <li><Link href="/contact">Contact</Link></li>
             <li><Link href="/help">Help and FAQ</Link></li>
             <li><Link href="/pricing">Pricing</Link></li>
-            <li><a href="#">Security and trust</a></li>
-            <li><a href="#">Platform status</a></li>
+            <li><Link href="/security">Security and trust</Link></li>
+            <li><Link href="/status">Platform status</Link></li>
             <li><Link href="/why-npi-mark">Why NPI Mark</Link></li>
-            <li><a href="#">Sign in</a></li>
+            <li><Link href="/sign-in">Sign in</Link></li>
             <li><Link href="/#cta">Get started</Link></li>
           </ul></div>
           <div className="ft-col"><h2><i className="ph-duotone ph-scales" />Legal</h2><ul>
-            <li><a href="#">Terms of Service</a></li>
-            <li><a href="#">Privacy Policy</a></li>
-            <li><a href="#">Your Privacy Choices</a></li>
-            <li><Link href="/report-a-problem">Remove my information</Link></li>
+            <li><Link href="/terms">Terms of Service</Link></li>
+            <li><Link href="/privacy">Privacy Policy</Link></li>
+            <li><Link href="/privacy-choices">Your Privacy Choices</Link></li>
+            <li><Link href="/remove-my-information">Remove my information</Link></li>
             <li><Link href="/report-a-problem">Report a problem with a listing</Link></li>
           </ul></div>
         </nav>

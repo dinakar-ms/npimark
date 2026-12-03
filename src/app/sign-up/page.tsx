@@ -123,7 +123,7 @@ export default function SignUpPage() {
                 </label>
               </div>
               <p className="su-fine">Allowances shown are for a paid month. Trial allowances, eligibility and the exact end date are confirmed in billing. Included users have separate logins; the price is for the package.</p>
-              <p className="su-fine">Need bulk data or a custom agreement? <a href="#">Talk to sales</a>. See <Link href="/pricing">full plan details</Link>.</p>
+              <p className="su-fine">Need bulk data or a custom agreement? <Link href="/contact">Talk to sales</Link>. See <Link href="/pricing">full plan details</Link>.</p>
             </div>
 
             <aside className="su-form-col">
@@ -152,7 +152,7 @@ export default function SignUpPage() {
                   <div className="su-meter" aria-hidden="true"><i id="suMeter" /></div>
                   <p className="si-err" id="suPassErr" hidden>Use 12 characters or more.</p>
                 </div>
-                <label className="su-agree"><input type="checkbox" id="suAgree" required /><span>I agree to the <Link href="/terms">Terms of Service</Link> and <a href="#">Privacy Policy</a></span></label>
+                <label className="su-agree"><input type="checkbox" id="suAgree" required /><span>I agree to the <Link href="/terms">Terms of Service</Link> and <Link href="/privacy">Privacy Policy</Link></span></label>
                 <p className="si-err" id="suAgreeErr" hidden>Agree to the terms to continue.</p>
                 <div className="su-human" id="suHuman" role="status"><i className="ph-duotone ph-shield-check" /><span>Human check</span><em>Verified on submit</em></div>
                 <p className="si-err" id="suPlanErr" hidden>Choose a package first.</p>

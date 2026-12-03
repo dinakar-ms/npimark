@@ -156,10 +156,10 @@ export default function NpsPasPage() {
               <p>Reference pages for people about to buy data about a profession: what the work is, how its people qualify, where they practice, and what the letters after their name mean.</p>
             </div>
             <div className="py-gl">
-              <a className="py-g" href="#"><span className="py-g-n">01</span><div><h3>What is a physician assistant (PA-C)?</h3><p>A generalist-trained licensed clinician who specialises by employment, and prescribes.</p></div><i className="ph ph-arrow-up-right" /></a>
-              <a className="py-g" href="#"><span className="py-g-n">02</span><div><h3>What does PA-C stand for?</h3><p>Physician assistant, certified - and the part of the abbreviation that carries information.</p></div><i className="ph ph-arrow-up-right" /></a>
+              <Link className="py-g" href="/glossary"><span className="py-g-n">01</span><div><h3>What is a physician assistant (PA-C)?</h3><p>A generalist-trained licensed clinician who specialises by employment, and prescribes.</p></div><i className="ph ph-arrow-up-right" /></Link>
+              <Link className="py-g" href="/glossary"><span className="py-g-n">02</span><div><h3>What does PA-C stand for?</h3><p>Physician assistant, certified - and the part of the abbreviation that carries information.</p></div><i className="ph ph-arrow-up-right" /></Link>
             </div>
-            <p className="py-fine"><a href="#">The whole glossary</a> covers every profession family and the credential letters that go with them.</p>
+            <p className="py-fine"><Link href="/glossary">The whole glossary</Link> covers every profession family and the credential letters that go with them.</p>
           </div>
         </section>
 
@@ -196,7 +196,7 @@ export default function NpsPasPage() {
               <div className="py-final-copy">
                 <h2>Search it now, free.</h2>
                 <p>Create an account to reveal contact details, export a list, or pull the same records through the API.</p>
-                <div className="py-btns"><a className="py-btn solid" href="#">Get started</a><Link className="py-btn line" href="/lists">Browse the lists</Link></div>
+                <div className="py-btns"><Link className="py-btn solid" href="/#cta">Get started</Link><Link className="py-btn line" href="/lists">Browse the lists</Link></div>
               </div>
               <div className="py-final-img npa" aria-hidden="true"><img src="/hero.webp" alt="" /></div>
             </div>
@@ -214,7 +214,7 @@ export default function NpsPasPage() {
               <p>Explore the public records, check your target segment, then choose the account or API access that fits your workflow.</p>
               <div className="cta-actions">
                 <Link className="btn-solid btn-green" href="/search">Find providers <i className="ph ph-arrow-up-right" /></Link>
-                <a className="cta-outline" href="#">Discuss your use case</a>
+                <Link className="cta-outline" href="/contact">Discuss your use case</Link>
               </div>
               <Link className="cta-ghost" href="/docs/api">Building an integration? Explore the API →</Link>
             </div>

@@ -61,7 +61,7 @@ export default function McpPage() {
                   <h1>Bring provider research <span className="sp-hl">into your assistant.</span></h1>
                   <p className="sp-sub">Model Context Protocol connects AI applications to external tools and data. The NPIMARK integration is designed to let your assistant query provider information through your account instead of relying on an answer from memory.</p>
                   <div className="idn-btns">
-                    <a className="idn-btn solid" href="#">Discuss MCP access</a>
+                    <Link className="idn-btn solid" href="/mcp">Discuss MCP access</Link>
                     <Link className="idn-btn ghost" href="/docs/api">Read the API reference</Link>
                   </div>
                 </div>
@@ -146,8 +146,8 @@ export default function McpPage() {
             <div className="idn-more">
               <Link href="/idn-data"><span className="idn-more-ic"><i className="ph-duotone ph-tree-structure" /></span><span>IDN &amp; health system intelligence</span><i className="ph ph-arrow-up-right idn-more-go" /></Link>
               <Link href="/pbm-data"><span className="idn-more-ic"><i className="ph-duotone ph-handshake" /></span><span>PBMs &amp; payer relationships</span><i className="ph ph-arrow-up-right idn-more-go" /></Link>
-              <a href="#"><span className="idn-more-ic"><i className="ph-duotone ph-device-mobile" /></span><span>NPIMARK on mobile</span><i className="ph ph-arrow-up-right idn-more-go" /></a>
-              <a href="#"><span className="idn-more-ic"><i className="ph-duotone ph-desktop-tower" /></span><span>EHR &amp; EMR intelligence</span><i className="ph ph-arrow-up-right idn-more-go" /></a>
+              <Link href="/mobile-app"><span className="idn-more-ic"><i className="ph-duotone ph-device-mobile" /></span><span>NPIMARK on mobile</span><i className="ph ph-arrow-up-right idn-more-go" /></Link>
+              <Link href="/ehr-data"><span className="idn-more-ic"><i className="ph-duotone ph-desktop-tower" /></span><span>EHR &amp; EMR intelligence</span><i className="ph ph-arrow-up-right idn-more-go" /></Link>
             </div>
           </div>
         </section>
@@ -164,7 +164,7 @@ export default function McpPage() {
               <p>Explore the public records, check your target segment, then choose the account or API access that fits your workflow.</p>
               <div className="cta-actions">
                 <Link className="btn-solid btn-green" href="/search">Find providers <i className="ph ph-arrow-up-right" /></Link>
-                <a className="cta-outline" href="#">Discuss your use case</a>
+                <Link className="cta-outline" href="/contact">Discuss your use case</Link>
               </div>
               <Link className="cta-ghost" href="/docs/api">Building an integration? Explore the API →</Link>
             </div>

@@ -158,18 +158,18 @@ export default function PhysiciansPage() {
               <p>Reference pages for people about to buy data about a profession: what the work is, how its people qualify, where they practice, and what the letters after their name mean.</p>
             </div>
             <div className="py-gl">
-              <a className="py-g" href="#"><span className="py-g-n">01</span><div><h3>What is a family medicine physician?</h3><p>The generalist specialty that covers every age, and how it differs from internal medicine.</p></div><i className="ph ph-arrow-up-right" /></a>
-              <a className="py-g" href="#"><span className="py-g-n">02</span><div><h3>What is an internal medicine physician?</h3><p>Adult general medicine, and the classification most sub-specialties are filed beneath.</p></div><i className="ph ph-arrow-up-right" /></a>
-              <a className="py-g" href="#"><span className="py-g-n">03</span><div><h3>What is a pediatrician?</h3><p>The generalist specialty defined by age rather than by organ system.</p></div><i className="ph ph-arrow-up-right" /></a>
-              <a className="py-g" href="#"><span className="py-g-n">04</span><div><h3>What is a cardiologist?</h3><p>An internist with a heart and vascular fellowship, and the sub-specialties beneath it.</p></div><i className="ph ph-arrow-up-right" /></a>
-              <a className="py-g" href="#"><span className="py-g-n">05</span><div><h3>What is an interventional cardiologist?</h3><p>Cardiology&apos;s catheter-based sub-specialty, and why it follows the cath labs.</p></div><i className="ph ph-arrow-up-right" /></a>
-              <a className="py-g" href="#"><span className="py-g-n">06</span><div><h3>What is an endocrinologist?</h3><p>Hormones, glands and metabolism - and why diabetes care reaches far beyond the specialty.</p></div><i className="ph ph-arrow-up-right" /></a>
-              <a className="py-g" href="#"><span className="py-g-n">07</span><div><h3>What is a gastroenterologist?</h3><p>A medical specialty with a procedure suite attached, and its own ambulatory centers.</p></div><i className="ph ph-arrow-up-right" /></a>
-              <a className="py-g" href="#"><span className="py-g-n">08</span><div><h3>What is a hematologist-oncologist?</h3><p>One combined fellowship, three possible codes on the record.</p></div><i className="ph ph-arrow-up-right" /></a>
-              <a className="py-g" href="#"><span className="py-g-n">09</span><div><h3>What is a medical oncologist?</h3><p>The systemic therapy arm of cancer care - one of three distinct oncology professions.</p></div><i className="ph ph-arrow-up-right" /></a>
-              <a className="py-g" href="#"><span className="py-g-n">10</span><div><h3>What is a nephrologist?</h3><p>Kidney medicine and dialysis - and not to be confused with urology.</p></div><i className="ph ph-arrow-up-right" /></a>
+              <Link className="py-g" href="/glossary"><span className="py-g-n">01</span><div><h3>What is a family medicine physician?</h3><p>The generalist specialty that covers every age, and how it differs from internal medicine.</p></div><i className="ph ph-arrow-up-right" /></Link>
+              <Link className="py-g" href="/glossary"><span className="py-g-n">02</span><div><h3>What is an internal medicine physician?</h3><p>Adult general medicine, and the classification most sub-specialties are filed beneath.</p></div><i className="ph ph-arrow-up-right" /></Link>
+              <Link className="py-g" href="/glossary"><span className="py-g-n">03</span><div><h3>What is a pediatrician?</h3><p>The generalist specialty defined by age rather than by organ system.</p></div><i className="ph ph-arrow-up-right" /></Link>
+              <Link className="py-g" href="/glossary"><span className="py-g-n">04</span><div><h3>What is a cardiologist?</h3><p>An internist with a heart and vascular fellowship, and the sub-specialties beneath it.</p></div><i className="ph ph-arrow-up-right" /></Link>
+              <Link className="py-g" href="/glossary"><span className="py-g-n">05</span><div><h3>What is an interventional cardiologist?</h3><p>Cardiology&apos;s catheter-based sub-specialty, and why it follows the cath labs.</p></div><i className="ph ph-arrow-up-right" /></Link>
+              <Link className="py-g" href="/glossary"><span className="py-g-n">06</span><div><h3>What is an endocrinologist?</h3><p>Hormones, glands and metabolism - and why diabetes care reaches far beyond the specialty.</p></div><i className="ph ph-arrow-up-right" /></Link>
+              <Link className="py-g" href="/glossary"><span className="py-g-n">07</span><div><h3>What is a gastroenterologist?</h3><p>A medical specialty with a procedure suite attached, and its own ambulatory centers.</p></div><i className="ph ph-arrow-up-right" /></Link>
+              <Link className="py-g" href="/glossary"><span className="py-g-n">08</span><div><h3>What is a hematologist-oncologist?</h3><p>One combined fellowship, three possible codes on the record.</p></div><i className="ph ph-arrow-up-right" /></Link>
+              <Link className="py-g" href="/glossary"><span className="py-g-n">09</span><div><h3>What is a medical oncologist?</h3><p>The systemic therapy arm of cancer care - one of three distinct oncology professions.</p></div><i className="ph ph-arrow-up-right" /></Link>
+              <Link className="py-g" href="/glossary"><span className="py-g-n">10</span><div><h3>What is a nephrologist?</h3><p>Kidney medicine and dialysis - and not to be confused with urology.</p></div><i className="ph ph-arrow-up-right" /></Link>
             </div>
-            <p className="py-fine"><a href="#">The whole glossary</a> covers every profession family and the credential letters that go with them.</p>
+            <p className="py-fine"><Link href="/glossary">The whole glossary</Link> covers every profession family and the credential letters that go with them.</p>
           </div>
         </section>
 
@@ -178,8 +178,8 @@ export default function PhysiciansPage() {
             <div className="sp-kicker">Go deeper</div>
             <h2>The organizations and people around them.</h2>
             <div className="py-deep">
-              <a className="py-d" href="#"><span className="py-d-ic"><i className="ph-duotone ph-crown-simple" /></span><h3>Healthcare leadership</h3><p>How many lead medicine at hospitals and health systems, by state.</p><i className="ph ph-arrow-up-right py-d-go" /></a>
-              <a className="py-d" href="#"><span className="py-d-ic"><i className="ph-duotone ph-first-aid-kit" /></span><h3>Medical directors</h3><p>Counted across hospitals, nursing homes, hospices and home health.</p><i className="ph ph-arrow-up-right py-d-go" /></a>
+              <Link className="py-d" href="/leadership"><span className="py-d-ic"><i className="ph-duotone ph-crown-simple" /></span><h3>Healthcare leadership</h3><p>How many lead medicine at hospitals and health systems, by state.</p><i className="ph ph-arrow-up-right py-d-go" /></Link>
+              <Link className="py-d" href="/leadership"><span className="py-d-ic"><i className="ph-duotone ph-first-aid-kit" /></span><h3>Medical directors</h3><p>Counted across hospitals, nursing homes, hospices and home health.</p><i className="ph ph-arrow-up-right py-d-go" /></Link>
               <Link className="py-d" href="/lists"><span className="py-d-ic"><i className="ph-duotone ph-hospital" /></span><h3>Hospitals</h3><p>Every certified hospital, with beds, ownership and the physicians who bill there.</p><i className="ph ph-arrow-up-right py-d-go" /></Link>
               <Link className="py-d" href="/directory"><span className="py-d-ic"><i className="ph-duotone ph-text-aa" /></span><h3>Browse A to Z</h3><p>Every provider by name, one letter at a time.</p><i className="ph ph-arrow-up-right py-d-go" /></Link>
             </div>
@@ -205,7 +205,7 @@ export default function PhysiciansPage() {
               <div className="py-final-copy">
                 <h2>Search it now, free.</h2>
                 <p>Create an account to reveal contact details, export a list, or pull the same records through the API.</p>
-                <div className="py-btns"><a className="py-btn solid" href="#">Get started</a><Link className="py-btn line" href="/lists">Browse the lists</Link></div>
+                <div className="py-btns"><Link className="py-btn solid" href="/#cta">Get started</Link><Link className="py-btn line" href="/lists">Browse the lists</Link></div>
               </div>
               <div className="py-final-img" aria-hidden="true"><img src="/hero.webp" alt="" /></div>
             </div>
@@ -223,7 +223,7 @@ export default function PhysiciansPage() {
               <p>Explore the public records, check your target segment, then choose the account or API access that fits your workflow.</p>
               <div className="cta-actions">
                 <Link className="btn-solid btn-green" href="/search">Find providers <i className="ph ph-arrow-up-right" /></Link>
-                <a className="cta-outline" href="#">Discuss your use case</a>
+                <Link className="cta-outline" href="/contact">Discuss your use case</Link>
               </div>
               <Link className="cta-ghost" href="/docs/api">Building an integration? Explore the API →</Link>
             </div>

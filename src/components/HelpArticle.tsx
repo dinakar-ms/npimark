@@ -1,6 +1,11 @@
 import { Fragment, type ReactNode } from "react";
 import Link from "next/link";
+import Script from "next/script";
 import { JsonLd } from "@/components/JsonLd";
+import { DarkFooter } from "@/components/DarkFooter";
+import { NewDesignHeader } from "@/components/NewDesignHeader";
+import { NewDesignCta } from "@/components/NewDesignCta";
+import { NewDesignScripts } from "@/components/NewDesignScripts";
 import { HELP_PAGES, helpPath } from "@/lib/help";
 import { siteUrl } from "@/lib/site";
 
@@ -50,7 +55,9 @@ export function HelpArticle({ article, name }: { article: HelpArticle; name: str
   const faq = article.faq ?? [];
 
   return (
-    <main className="np-help-page">
+    <>
+    <main className="np-help-page nd-home">
+      <NewDesignHeader />
       <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -184,5 +191,10 @@ export function HelpArticle({ article, name }: { article: HelpArticle; name: str
         </div>
       </section>
     </main>
+    <NewDesignCta />
+    <DarkFooter />
+    <NewDesignScripts />
+    <Script src="https://unpkg.com/@phosphor-icons/web@2.1.1" strategy="beforeInteractive" />
+    </>
   );
 }

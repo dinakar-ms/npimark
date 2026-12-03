@@ -73,7 +73,7 @@ export default function SystemsPage() {
                   <h1>Health systems <span className="sp-hl">and chains</span></h1>
                   <p className="sp-sub">Which hospitals, nursing homes and home health agencies belong to which system, as the public record has it. Each system lists its member facilities, with a profile for every one we hold.</p>
                   <div className="hs-btns">
-                    <a className="hs-btn solid" href="#">View contacts - sign up free</a>
+                    <Link className="hs-btn solid" href="/#cta">View contacts - sign up free</Link>
                     <Link className="hs-btn ghost" href="/lists">Browse lists</Link>
                   </div>
                 </div>
@@ -160,7 +160,7 @@ export default function SystemsPage() {
               <p className="hs-fine">Ownership reflects the system{"'"}s general acute care hospitals, weighted by beds. {'"'}Facilities (all kinds){'"'} counts hospitals, nursing homes, home health and hospice agencies and other certified facilities together.</p>
               <div className="hs-pager"><span id="hs-count">1–50 of 707</span><a className="hs-next" href="#">Next 50<i className="ph ph-arrow-right" /></a></div>
             </div>
-            <div className="hs-also"><span>Also:</span><Link href="/lists">Provider and facility lists</Link><a href="#">Healthcare leadership by role</a><Link href="/directory">The full directory</Link></div>
+            <div className="hs-also"><span>Also:</span><Link href="/lists">Provider and facility lists</Link><Link href="/leadership">Healthcare leadership by role</Link><Link href="/directory">The full directory</Link></div>
           </div>
         </section>
 
@@ -208,7 +208,7 @@ export default function SystemsPage() {
                 <h2>Selling to a system?</h2>
                 <p>Signed-in customers see the named leadership behind each facility{"'"}s role counts, and can build the account list with their own filters.</p>
                 <div className="hs-btns">
-                  <a className="hs-btn solid" href="#">View contacts - sign up free</a>
+                  <Link className="hs-btn solid" href="/#cta">View contacts - sign up free</Link>
                   <Link className="hs-btn line" href="/search">Search providers</Link>
                 </div>
               </div>
@@ -235,7 +235,7 @@ export default function SystemsPage() {
               <p>Explore the public records, check your target segment, then choose the account or API access that fits your workflow.</p>
               <div className="cta-actions">
                 <Link className="btn-solid btn-green" href="/search">Find providers <i className="ph ph-arrow-up-right" /></Link>
-                <a className="cta-outline" href="#">Discuss your use case</a>
+                <Link className="cta-outline" href="/contact">Discuss your use case</Link>
               </div>
               <Link className="cta-ghost" href="/docs/api">Building an integration? Explore the API →</Link>
             </div>

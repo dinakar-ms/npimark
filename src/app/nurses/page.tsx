@@ -158,13 +158,13 @@ export default function NursesPage() {
               <p>Reference pages for people about to buy data about a profession: what the work is, how its people qualify, where they practice, and what the letters after their name mean.</p>
             </div>
             <div className="py-gl">
-              <a className="py-g" href="#"><span className="py-g-n">01</span><div><h3>What is a nurse practitioner (NP)?</h3><p>An advanced practice nurse who diagnoses and prescribes - within the scope the state allows.</p></div><i className="ph ph-arrow-up-right" /></a>
-              <a className="py-g" href="#"><span className="py-g-n">02</span><div><h3>What is a family nurse practitioner?</h3><p>The all-ages NP certification, and the largest NP population in the country.</p></div><i className="ph ph-arrow-up-right" /></a>
-              <a className="py-g" href="#"><span className="py-g-n">03</span><div><h3>What is a registered nurse (RN)?</h3><p>The largest healthcare profession, and what an identifier on the record does and does not mean.</p></div><i className="ph ph-arrow-up-right" /></a>
-              <a className="py-g" href="#"><span className="py-g-n">04</span><div><h3>What does NP stand for?</h3><p>Nurse practitioner - same credential everywhere, different scope in every state.</p></div><i className="ph ph-arrow-up-right" /></a>
-              <a className="py-g" href="#"><span className="py-g-n">05</span><div><h3>What does CRNA stand for?</h3><p>Certified registered nurse anesthetist - much of the anesthesia workforce.</p></div><i className="ph ph-arrow-up-right" /></a>
+              <Link className="py-g" href="/glossary"><span className="py-g-n">01</span><div><h3>What is a nurse practitioner (NP)?</h3><p>An advanced practice nurse who diagnoses and prescribes - within the scope the state allows.</p></div><i className="ph ph-arrow-up-right" /></Link>
+              <Link className="py-g" href="/glossary"><span className="py-g-n">02</span><div><h3>What is a family nurse practitioner?</h3><p>The all-ages NP certification, and the largest NP population in the country.</p></div><i className="ph ph-arrow-up-right" /></Link>
+              <Link className="py-g" href="/glossary"><span className="py-g-n">03</span><div><h3>What is a registered nurse (RN)?</h3><p>The largest healthcare profession, and what an identifier on the record does and does not mean.</p></div><i className="ph ph-arrow-up-right" /></Link>
+              <Link className="py-g" href="/glossary"><span className="py-g-n">04</span><div><h3>What does NP stand for?</h3><p>Nurse practitioner - same credential everywhere, different scope in every state.</p></div><i className="ph ph-arrow-up-right" /></Link>
+              <Link className="py-g" href="/glossary"><span className="py-g-n">05</span><div><h3>What does CRNA stand for?</h3><p>Certified registered nurse anesthetist - much of the anesthesia workforce.</p></div><i className="ph ph-arrow-up-right" /></Link>
             </div>
-            <p className="py-fine"><a href="#">The whole glossary</a> covers every profession family and the credential letters that go with them.</p>
+            <p className="py-fine"><Link href="/glossary">The whole glossary</Link> covers every profession family and the credential letters that go with them.</p>
           </div>
         </section>
 
@@ -173,8 +173,8 @@ export default function NursesPage() {
             <div className="sp-kicker">Go deeper</div>
             <h2>The organizations and people around them.</h2>
             <div className="py-deep">
-              <a className="py-d" href="#"><span className="py-d-ic"><i className="ph-duotone ph-crown-simple" /></span><h3>Healthcare leadership</h3><p>How many lead nursing at hospitals and care facilities, by state.</p><i className="ph ph-arrow-up-right py-d-go" /></a>
-              <a className="py-d" href="#"><span className="py-d-ic"><i className="ph-duotone ph-first-aid" /></span><h3>Directors of nursing</h3><p>The people who run nursing in long-term care, counted by state.</p><i className="ph ph-arrow-up-right py-d-go" /></a>
+              <Link className="py-d" href="/leadership"><span className="py-d-ic"><i className="ph-duotone ph-crown-simple" /></span><h3>Healthcare leadership</h3><p>How many lead nursing at hospitals and care facilities, by state.</p><i className="ph ph-arrow-up-right py-d-go" /></Link>
+              <Link className="py-d" href="/leadership"><span className="py-d-ic"><i className="ph-duotone ph-first-aid" /></span><h3>Directors of nursing</h3><p>The people who run nursing in long-term care, counted by state.</p><i className="ph ph-arrow-up-right py-d-go" /></Link>
               <Link className="py-d" href="/lists"><span className="py-d-ic"><i className="ph-duotone ph-bed" /></span><h3>Nursing homes</h3><p>Every certified facility with beds, ownership and ratings.</p><i className="ph ph-arrow-up-right py-d-go" /></Link>
               <Link className="py-d" href="/lists"><span className="py-d-ic"><i className="ph-duotone ph-list-dashes" /></span><h3>All lists</h3><p>Every profession and specialty, with counts you can see before you sign up.</p><i className="ph ph-arrow-up-right py-d-go" /></Link>
             </div>
@@ -200,7 +200,7 @@ export default function NursesPage() {
               <div className="py-final-copy">
                 <h2>Search it now, free.</h2>
                 <p>Create an account to reveal contact details, export a list, or pull the same records through the API.</p>
-                <div className="py-btns"><a className="py-btn solid" href="#">Get started</a><Link className="py-btn line" href="/lists">Browse the lists</Link></div>
+                <div className="py-btns"><Link className="py-btn solid" href="/#cta">Get started</Link><Link className="py-btn line" href="/lists">Browse the lists</Link></div>
               </div>
               <div className="py-final-img nurse" aria-hidden="true"><img src="/hero.webp" alt="" /></div>
             </div>
@@ -218,7 +218,7 @@ export default function NursesPage() {
               <p>Explore the public records, check your target segment, then choose the account or API access that fits your workflow.</p>
               <div className="cta-actions">
                 <Link className="btn-solid btn-green" href="/search">Find providers <i className="ph ph-arrow-up-right" /></Link>
-                <a className="cta-outline" href="#">Discuss your use case</a>
+                <Link className="cta-outline" href="/contact">Discuss your use case</Link>
               </div>
               <Link className="cta-ghost" href="/docs/api">Building an integration? Explore the API →</Link>
             </div>

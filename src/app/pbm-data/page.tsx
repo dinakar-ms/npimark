@@ -61,8 +61,8 @@ export default function PbmDataPage() {
                   <h1>Know which relationship <span className="sp-hl">you&rsquo;re looking at.</span></h1>
                   <p className="sp-sub">Pharmacy benefit managers help administer prescription drug benefits. That is a different relationship from a provider participating in a health plan, and different again from what a plan actually covers. We hold the last of those three. Keep them separate when building your research brief.</p>
                   <div className="idn-btns">
-                    <a className="idn-btn solid" href="#">Request a coverage review</a>
-                    <a className="idn-btn ghost" href="#">Explore available data</a>
+                    <Link className="idn-btn solid" href="/contact">Request a coverage review</Link>
+                    <Link className="idn-btn ghost" href="/data">Explore available data</Link>
                   </div>
                 </div>
                 <aside className="idn-start">
@@ -151,8 +151,8 @@ export default function PbmDataPage() {
             <div className="idn-more">
               <Link href="/idn-data"><span className="idn-more-ic"><i className="ph-duotone ph-tree-structure" /></span><span>IDN &amp; health system intelligence</span><i className="ph ph-arrow-up-right idn-more-go" /></Link>
               <Link href="/mcp"><span className="idn-more-ic"><i className="ph-duotone ph-robot" /></span><span>NPIMARK for AI assistants</span><i className="ph ph-arrow-up-right idn-more-go" /></Link>
-              <a href="#"><span className="idn-more-ic"><i className="ph-duotone ph-device-mobile" /></span><span>NPIMARK on mobile</span><i className="ph ph-arrow-up-right idn-more-go" /></a>
-              <a href="#"><span className="idn-more-ic"><i className="ph-duotone ph-desktop-tower" /></span><span>EHR &amp; EMR intelligence</span><i className="ph ph-arrow-up-right idn-more-go" /></a>
+              <Link href="/mobile-app"><span className="idn-more-ic"><i className="ph-duotone ph-device-mobile" /></span><span>NPIMARK on mobile</span><i className="ph ph-arrow-up-right idn-more-go" /></Link>
+              <Link href="/ehr-data"><span className="idn-more-ic"><i className="ph-duotone ph-desktop-tower" /></span><span>EHR &amp; EMR intelligence</span><i className="ph ph-arrow-up-right idn-more-go" /></Link>
             </div>
           </div>
         </section>
@@ -169,7 +169,7 @@ export default function PbmDataPage() {
               <p>Explore the public records, check your target segment, then choose the account or API access that fits your workflow.</p>
               <div className="cta-actions">
                 <Link className="btn-solid btn-green" href="/search">Find providers <i className="ph ph-arrow-up-right" /></Link>
-                <a className="cta-outline" href="#">Discuss your use case</a>
+                <Link className="cta-outline" href="/contact">Discuss your use case</Link>
               </div>
               <Link className="cta-ghost" href="/docs/api">Building an integration? Explore the API →</Link>
             </div>

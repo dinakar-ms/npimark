@@ -75,10 +75,10 @@ export default function ListsPage() {
                   <a className="ls-quote" href="#"><i className="ph ph-database" />Buy bulk data · Request a quote</a>
                   <p className="sp-sub">Every list below is counted from the live register: how many records it holds, how many carry a work email, and how many of those emails sit in the trusted tier. Pick a list to see it by state, what each record carries and a sample record.</p>
                   <div className="ls-btns">
-                    <a className="ls-btn solid" href="#">Get a free sample</a>
-                    <a className="ls-btn ghost" href="#">Build a custom list</a>
+                    <Link className="ls-btn solid" href="/contact">Get a free sample</Link>
+                    <Link className="ls-btn ghost" href="/lists">Build a custom list</Link>
                   </div>
-                  <p className="ls-note">Not sure which of these you need? The <a href="#">specialty and credential glossary</a> explains what each profession is, how its people qualify, and which list belongs to it.</p>
+                  <p className="ls-note">Not sure which of these you need? The <Link href="/glossary">specialty and credential glossary</Link> explains what each profession is, how its people qualify, and which list belongs to it.</p>
                 </div>
               </div>
             </div>
@@ -148,7 +148,7 @@ export default function ListsPage() {
             </div>
             <div className="ls-also"><span>Also:</span>
               <Link href="/systems">Health systems and chains</Link>
-              <a href="#">Healthcare leadership by role</a>
+              <Link href="/leadership">Healthcare leadership by role</Link>
               <Link href="/directory">The full directory</Link>
             </div>
           </div>
@@ -979,7 +979,7 @@ export default function ListsPage() {
               <p>Explore the public records, check your target segment, then choose the account or API access that fits your workflow.</p>
               <div className="cta-actions">
                 <Link className="btn-solid btn-green" href="/search">Find providers <i className="ph ph-arrow-up-right" /></Link>
-                <a className="cta-outline" href="#">Discuss your use case</a>
+                <Link className="cta-outline" href="/contact">Discuss your use case</Link>
               </div>
               <Link className="cta-ghost" href="/docs/api">Building an integration? Explore the API →</Link>
             </div>

@@ -1,7 +1,12 @@
 import { connection } from "next/server";
 import type { Metadata } from "next";
 import Link from "next/link";
+import Script from "next/script";
 import { JsonLd } from "@/components/JsonLd";
+import { DarkFooter } from "@/components/DarkFooter";
+import { NewDesignHeader } from "@/components/NewDesignHeader";
+import { NewDesignCta } from "@/components/NewDesignCta";
+import { NewDesignScripts } from "@/components/NewDesignScripts";
 import { listCatalogue, listSystems, providerCount } from "@/lib/api";
 import {
   boundary,
@@ -396,7 +401,9 @@ export default async function DataPage() {
   push(n(f.leadership), "leadership contacts, counted by role on public pages");
 
   return (
-    <main>
+    <>
+    <main className="nd-home">
+      <NewDesignHeader />
       <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -1032,5 +1039,10 @@ export default async function DataPage() {
         </div>
       </section>
     </main>
+    <NewDesignCta />
+    <DarkFooter />
+    <NewDesignScripts />
+    <Script src="https://unpkg.com/@phosphor-icons/web@2.1.1" strategy="beforeInteractive" />
+    </>
   );
 }

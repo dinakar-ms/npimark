@@ -314,7 +314,7 @@ export default async function Home() {
                 </div>
                 <p className="rec-label">Contact access</p>
                 <ul className="rec-lines">
-                  <li><a href="#">Sign in to reveal available contact details</a><span className="rec-kind">work email</span><span className="tag tag-ok">trusted</span></li>
+                  <li><Link href="/sign-in">Sign in to reveal available contact details</Link><span className="rec-kind">work email</span><span className="tag tag-ok">trusted</span></li>
                   <li><code>2124813333</code><span className="rec-kind">practice phone</span></li>
                 </ul>
                 <p className="rec-label">On a contracted plan, agreed with us first</p>

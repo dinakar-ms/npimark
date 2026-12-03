@@ -1,6 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Script from "next/script";
 import { JsonLd } from "@/components/JsonLd";
+import { DarkFooter } from "@/components/DarkFooter";
+import { NewDesignHeader } from "@/components/NewDesignHeader";
+import { NewDesignCta } from "@/components/NewDesignCta";
+import { NewDesignScripts } from "@/components/NewDesignScripts";
 import { siteUrl, socialCard } from "@/lib/site";
 
 /**
@@ -100,7 +105,9 @@ export const metadata: Metadata = {
 
 export default function IntentDataPage() {
   return (
-    <main>
+    <>
+    <main className="nd-home">
+      <NewDesignHeader />
       <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -266,5 +273,10 @@ export default function IntentDataPage() {
         </div>
       </section>
     </main>
+    <NewDesignCta />
+    <DarkFooter />
+    <NewDesignScripts />
+    <Script src="https://unpkg.com/@phosphor-icons/web@2.1.1" strategy="beforeInteractive" />
+    </>
   );
 }

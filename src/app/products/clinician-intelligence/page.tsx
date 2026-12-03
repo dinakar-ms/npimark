@@ -1,5 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Script from "next/script";
+import { DarkFooter } from "@/components/DarkFooter";
+import { NewDesignHeader } from "@/components/NewDesignHeader";
+import { NewDesignCta } from "@/components/NewDesignCta";
+import { NewDesignScripts } from "@/components/NewDesignScripts";
 import { salesHref, socialCard } from "@/lib/site";
 import styles from "./product.module.css";
 
@@ -21,7 +26,9 @@ const workflows = [
 
 export default function ClinicianIntelligencePage() {
   const contact = salesHref("Clinician Intelligence pilot inquiry");
-  return <main className={styles.page}>
+  return <>
+  <main className={`${styles.page} nd-home`}>
+    <NewDesignHeader />
     <section className={styles.hero}>
       <div>
         <p className={styles.kicker}>NPIMARK / Clinician Intelligence</p>
@@ -78,5 +85,10 @@ export default function ClinicianIntelligencePage() {
 
     <section className={styles.cta}><div><p className={styles.kicker}>Start with your use case</p><h2>What would you like to verify?</h2><p>Tell us your workflow, file size and the evidence you need. Please don’t email candidate files or personal records with your inquiry.</p></div><a className="btn primary lg" href={contact}>Discuss a pilot ↗</a></section>
     <p className={styles.small}>Looking for an existing data product? <Link href="/directory">Explore the directory</Link> or <Link href="/bulk-data">request a bulk-data quote</Link>.</p>
-  </main>;
+  </main>
+  <NewDesignCta />
+  <DarkFooter />
+  <NewDesignScripts />
+  <Script src="https://unpkg.com/@phosphor-icons/web@2.1.1" strategy="beforeInteractive" />
+  </>;
 }

@@ -161,10 +161,10 @@ export default function ChiropractorsPage() {
               <p>Reference pages for people about to buy data about a profession: what the work is, how its people qualify, where they practice, and what the letters after their name mean.</p>
             </div>
             <div className="py-gl">
-              <a className="py-g" href="#"><span className="py-g-n">01</span><div><h3>What is a chiropractor (DC)?</h3><p>Manual musculoskeletal practice, portal of entry in every state, almost entirely small business.</p></div><i className="ph ph-arrow-up-right" /></a>
-              <a className="py-g" href="#"><span className="py-g-n">02</span><div><h3>What does DC stand for?</h3><p>Doctor of Chiropractic - portal of entry, and no prescribing anywhere.</p></div><i className="ph ph-arrow-up-right" /></a>
+              <Link className="py-g" href="/glossary"><span className="py-g-n">01</span><div><h3>What is a chiropractor (DC)?</h3><p>Manual musculoskeletal practice, portal of entry in every state, almost entirely small business.</p></div><i className="ph ph-arrow-up-right" /></Link>
+              <Link className="py-g" href="/glossary"><span className="py-g-n">02</span><div><h3>What does DC stand for?</h3><p>Doctor of Chiropractic - portal of entry, and no prescribing anywhere.</p></div><i className="ph ph-arrow-up-right" /></Link>
             </div>
-            <p className="py-fine"><a href="#">The whole glossary</a> covers every profession family and the credential letters that go with them.</p>
+            <p className="py-fine"><Link href="/glossary">The whole glossary</Link> covers every profession family and the credential letters that go with them.</p>
           </div>
         </section>
 
@@ -201,7 +201,7 @@ export default function ChiropractorsPage() {
               <div className="py-final-copy">
                 <h2>Search it now, free.</h2>
                 <p>Create an account to reveal contact details, export a list, or pull the same records through the API.</p>
-                <div className="py-btns"><a className="py-btn solid" href="#">Get started</a><Link className="py-btn line" href="/lists">Browse the lists</Link></div>
+                <div className="py-btns"><Link className="py-btn solid" href="/#cta">Get started</Link><Link className="py-btn line" href="/lists">Browse the lists</Link></div>
               </div>
               <div className="py-final-img dent" aria-hidden="true"><span className="dn-final-ic"><i className="ph-duotone ph-person-simple" /></span></div>
             </div>
@@ -219,7 +219,7 @@ export default function ChiropractorsPage() {
               <p>Explore the public records, check your target segment, then choose the account or API access that fits your workflow.</p>
               <div className="cta-actions">
                 <Link className="btn-solid btn-green" href="/search">Find providers <i className="ph ph-arrow-up-right" /></Link>
-                <a className="cta-outline" href="#">Discuss your use case</a>
+                <Link className="cta-outline" href="/contact">Discuss your use case</Link>
               </div>
               <Link className="cta-ghost" href="/docs/api">Building an integration? Explore the API →</Link>
             </div>

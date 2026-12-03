@@ -170,7 +170,7 @@ export default function HealthcareProfessionalsPage() {
               <p>Reference pages for people about to buy data about a profession: what the work is, how its people qualify, where they practice, and what the letters after their name mean.</p>
             </div>
             <div className="py-gl">
-              <a className="py-g" href="#"><span className="py-g-n">01</span><div><h3>What is a registered dietitian?</h3><p>The credentialled nutrition profession - and why nutritionist is not a reliable filter.</p></div><i className="ph ph-arrow-up-right" /></a>
+              <Link className="py-g" href="/glossary"><span className="py-g-n">01</span><div><h3>What is a registered dietitian?</h3><p>The credentialled nutrition profession - and why nutritionist is not a reliable filter.</p></div><i className="ph ph-arrow-up-right" /></Link>
             </div>
             <p className="py-fine"><Link href="/glossary">The whole glossary</Link> covers every profession family and the credential letters that go with them.</p>
           </div>
@@ -182,7 +182,7 @@ export default function HealthcareProfessionalsPage() {
             <h2>The organizations and people around them.</h2>
             <div className="py-deep">
               <Link className="py-d" href="/lists"><span className="py-d-ic"><i className="ph-duotone ph-list-dashes" /></span><h3>All lists</h3><p>Every profession and specialty, with counts you can see before you sign up.</p><i className="ph ph-arrow-up-right py-d-go" /></Link>
-              <a className="py-d" href="#"><span className="py-d-ic"><i className="ph-duotone ph-crown-simple" /></span><h3>Who runs healthcare organizations</h3><p>Executives, administrators and owners, counted by role and state.</p><i className="ph ph-arrow-up-right py-d-go" /></a>
+              <Link className="py-d" href="/leadership"><span className="py-d-ic"><i className="ph-duotone ph-crown-simple" /></span><h3>Who runs healthcare organizations</h3><p>Executives, administrators and owners, counted by role and state.</p><i className="ph ph-arrow-up-right py-d-go" /></Link>
               <Link className="py-d" href="/systems"><span className="py-d-ic"><i className="ph-duotone ph-hospital" /></span><h3>Facilities</h3><p>Hospitals, nursing homes, hospices, home health and dialysis, by state and town.</p><i className="ph ph-arrow-up-right py-d-go" /></Link>
               <Link className="py-d" href="/directory"><span className="py-d-ic"><i className="ph-duotone ph-text-aa" /></span><h3>Browse A to Z</h3><p>Providers and organizations by name.</p><i className="ph ph-arrow-up-right py-d-go" /></Link>
             </div>
@@ -208,7 +208,7 @@ export default function HealthcareProfessionalsPage() {
               <div className="py-final-copy">
                 <h2>Search it now, free.</h2>
                 <p>Create an account to reveal contact details, export a list, or pull the same records through the API.</p>
-                <div className="py-btns"><a className="py-btn solid" href="#">Get started</a><Link className="py-btn line" href="/lists">Browse the lists</Link></div>
+                <div className="py-btns"><Link className="py-btn solid" href="/#cta">Get started</Link><Link className="py-btn line" href="/lists">Browse the lists</Link></div>
               </div>
               <div className="py-final-img" aria-hidden="true"><img src="/hero.webp" alt="" /></div>
             </div>
@@ -226,7 +226,7 @@ export default function HealthcareProfessionalsPage() {
               <p>Explore the public records, check your target segment, then choose the account or API access that fits your workflow.</p>
               <div className="cta-actions">
                 <Link className="btn-solid btn-green" href="/search">Find providers <i className="ph ph-arrow-up-right" /></Link>
-                <a className="cta-outline" href="#">Discuss your use case</a>
+                <Link className="cta-outline" href="/contact">Discuss your use case</Link>
               </div>
               <Link className="cta-ghost" href="/docs/api">Building an integration? Explore the API →</Link>
             </div>

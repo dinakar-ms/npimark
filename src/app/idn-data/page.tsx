@@ -62,7 +62,7 @@ export default function IdnDataPage() {
                   <p className="sp-sub">Start with a health system, follow its member facilities, and build a clearer picture of the account. An integrated delivery network connects care settings under a coordinated organization; the relationships matter as much as the individual records.</p>
                   <div className="idn-btns">
                     <Link className="idn-btn solid" href="/systems">Explore health systems</Link>
-                    <a className="idn-btn ghost" href="#">Discuss your coverage needs</a>
+                    <Link className="idn-btn ghost" href="/contact">Discuss your coverage needs</Link>
                   </div>
                 </div>
                 <aside className="idn-start">
@@ -137,10 +137,10 @@ export default function IdnDataPage() {
           <div className="wrap">
             <h2>Explore more of NPIMARK</h2>
             <div className="idn-more">
-              <a href="#"><span className="idn-more-ic"><i className="ph-duotone ph-handshake" /></span><span>PBMs &amp; payer relationships</span><i className="ph ph-arrow-up-right idn-more-go" /></a>
-              <a href="#"><span className="idn-more-ic"><i className="ph-duotone ph-robot" /></span><span>NPIMARK for AI assistants</span><i className="ph ph-arrow-up-right idn-more-go" /></a>
-              <a href="#"><span className="idn-more-ic"><i className="ph-duotone ph-device-mobile" /></span><span>NPIMARK on mobile</span><i className="ph ph-arrow-up-right idn-more-go" /></a>
-              <a href="#"><span className="idn-more-ic"><i className="ph-duotone ph-desktop-tower" /></span><span>EHR &amp; EMR intelligence</span><i className="ph ph-arrow-up-right idn-more-go" /></a>
+              <Link href="/pbm-data"><span className="idn-more-ic"><i className="ph-duotone ph-handshake" /></span><span>PBMs &amp; payer relationships</span><i className="ph ph-arrow-up-right idn-more-go" /></Link>
+              <Link href="/mcp"><span className="idn-more-ic"><i className="ph-duotone ph-robot" /></span><span>NPIMARK for AI assistants</span><i className="ph ph-arrow-up-right idn-more-go" /></Link>
+              <Link href="/mobile-app"><span className="idn-more-ic"><i className="ph-duotone ph-device-mobile" /></span><span>NPIMARK on mobile</span><i className="ph ph-arrow-up-right idn-more-go" /></Link>
+              <Link href="/ehr-data"><span className="idn-more-ic"><i className="ph-duotone ph-desktop-tower" /></span><span>EHR &amp; EMR intelligence</span><i className="ph ph-arrow-up-right idn-more-go" /></Link>
             </div>
           </div>
         </section>
@@ -157,7 +157,7 @@ export default function IdnDataPage() {
               <p>Explore the public records, check your target segment, then choose the account or API access that fits your workflow.</p>
               <div className="cta-actions">
                 <Link className="btn-solid btn-green" href="/search">Find providers <i className="ph ph-arrow-up-right" /></Link>
-                <a className="cta-outline" href="#">Discuss your use case</a>
+                <Link className="cta-outline" href="/contact">Discuss your use case</Link>
               </div>
               <Link className="cta-ghost" href="/docs/api">Building an integration? Explore the API →</Link>
             </div>
@@ -177,17 +177,6 @@ export default function IdnDataPage() {
 
       <NewDesignScripts />
       <Script src="https://unpkg.com/@phosphor-icons/web@2.1.1" strategy="beforeInteractive" />
-      <script dangerouslySetInnerHTML={{ __html: `
-        document.body.addEventListener('click', function(e) {
-          var li = e.target.closest('.idn-rel-list li');
-          if (!li) return;
-          var map = document.querySelector('.idn-map');
-          if (!map) return;
-          document.querySelectorAll('.idn-rel-list li').forEach(function(el) { el.classList.remove('on'); });
-          li.classList.add('on');
-          map.setAttribute('data-on', li.getAttribute('data-k'));
-        });
-      `}} />
     </>
   );
 }

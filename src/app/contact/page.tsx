@@ -1,8 +1,13 @@
 import { connection } from "next/server";
 import type { Metadata } from "next";
+import Script from "next/script";
 import { draftOf, draftRobots } from "@/lib/draft";
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
+import { DarkFooter } from "@/components/DarkFooter";
+import { NewDesignHeader } from "@/components/NewDesignHeader";
+import { NewDesignCta } from "@/components/NewDesignCta";
+import { NewDesignScripts } from "@/components/NewDesignScripts";
 import { ChannelNote, DraftNotice, FactParagraph } from "@/components/OwnerNotes";
 import { COMPANY, channels, answered } from "@/content/company";
 import { TARGET_DAYS } from "@/content/legal/removal";
@@ -43,7 +48,9 @@ export default async function ContactPage() {
   const named = contact.filter((c) => c.address !== null);
 
   return (
-    <main className="np-company-page np-contact-page">
+    <>
+    <main className="np-company-page np-contact-page nd-home">
+      <NewDesignHeader />
       <div className="wrap" style={{paddingTop: 24}}><Link className="btn primary" href="/bulk-data">Buying a large list? Request a bulk quote</Link></div>
       <JsonLd
         data={{
@@ -205,5 +212,10 @@ export default async function ContactPage() {
         </div>
       </section>
     </main>
+    <NewDesignCta />
+    <DarkFooter />
+    <NewDesignScripts />
+    <Script src="https://unpkg.com/@phosphor-icons/web@2.1.1" strategy="beforeInteractive" />
+    </>
   );
 }

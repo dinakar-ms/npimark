@@ -281,6 +281,15 @@ body:has(.nd-status.nd-home) > .np-next-step {
   display: none !important;
 }
 
+/* Generic: hide old layout chrome on any nd-home page */
+body:has(.nd-home) > header.nav,
+body:has(.nd-home) .site-nav,
+body:has(.nd-home) > footer.footer,
+body:has(.nd-home) .site-footer,
+body:has(.nd-home) > .np-next-step {
+  display: none !important;
+}
+
 /* ── Base resets for homepage ── */
 .nd-home { font-family: var(--nd-font-body); font-size: 15px; line-height: 1.55; color: var(--nd-text); }
 .nd-home *, .nd-home *::before, .nd-home *::after { box-sizing: border-box; }

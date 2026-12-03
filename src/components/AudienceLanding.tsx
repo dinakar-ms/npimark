@@ -1,6 +1,11 @@
 import { connection } from "next/server";
 import Link from "next/link";
+import Script from "next/script";
 import { JsonLd } from "@/components/JsonLd";
+import { DarkFooter } from "@/components/DarkFooter";
+import { NewDesignHeader } from "@/components/NewDesignHeader";
+import { NewDesignCta } from "@/components/NewDesignCta";
+import { NewDesignScripts } from "@/components/NewDesignScripts";
 import { listCatalogue, type ListCatalogue, type TaxonomyListSummary } from "@/lib/api";
 import { METROS, specialtyPath } from "@/lib/geo";
 import { glossaryForAudience, glossaryLinkable, glossaryPath } from "@/lib/glossary";
@@ -100,7 +105,9 @@ export async function AudienceLanding({ audience }: { audience: Audience }) {
     : [];
 
   return (
-    <main>
+    <>
+    <main className="nd-home">
+      <NewDesignHeader />
       <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -353,5 +360,10 @@ export async function AudienceLanding({ audience }: { audience: Audience }) {
         </div>
       </section>
     </main>
+    <NewDesignCta />
+    <DarkFooter />
+    <NewDesignScripts />
+    <Script src="https://unpkg.com/@phosphor-icons/web@2.1.1" strategy="beforeInteractive" />
+    </>
   );
 }

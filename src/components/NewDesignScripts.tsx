@@ -66,6 +66,19 @@ export function NewDesignScripts() {
       );
     });
 
+    // IDN relationship diagram switcher (hover + focus + click, matching ZIP design)
+    const idnMap = document.querySelector(".idn-map");
+    const idnItems = document.querySelectorAll<HTMLElement>(".idn-rel-list li");
+    const idnSet = (li: HTMLElement) => {
+      idnItems.forEach((x) => x.classList.toggle("on", x === li));
+      if (idnMap) idnMap.setAttribute("data-on", li.getAttribute("data-k") ?? "member");
+    };
+    idnItems.forEach((li) => {
+      li.addEventListener("mouseenter", () => idnSet(li));
+      li.addEventListener("focus", () => idnSet(li));
+      li.addEventListener("click", () => idnSet(li));
+    });
+
     return () => {
       io.disconnect();
       counter.disconnect();

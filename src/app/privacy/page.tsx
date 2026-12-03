@@ -1,7 +1,12 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { draftRobots } from "@/lib/draft";
 import { connection } from "next/server";
 import { LegalDocument } from "@/components/LegalDocument";
+import { DarkFooter } from "@/components/DarkFooter";
+import { NewDesignHeader } from "@/components/NewDesignHeader";
+import { NewDesignCta } from "@/components/NewDesignCta";
+import { NewDesignScripts } from "@/components/NewDesignScripts";
 import { PRIVACY } from "@/content/legal/privacy";
 import { socialCard } from "@/lib/site";
 
@@ -24,5 +29,14 @@ export const metadata: Metadata = {
 export default async function PrivacyPage() {
   // Per request, for the same reason as /terms: LEGAL_PAGES_APPROVED is read at run time.
   await connection();
-  return <LegalDocument doc={PRIVACY} eyebrow="Legal" />;
+  return (
+    <div className="nd-home">
+      <NewDesignHeader />
+      <LegalDocument doc={PRIVACY} eyebrow="Legal" />
+      <NewDesignCta />
+      <DarkFooter />
+      <NewDesignScripts />
+      <Script src="https://unpkg.com/@phosphor-icons/web@2.1.1" strategy="beforeInteractive" />
+    </div>
+  );
 }

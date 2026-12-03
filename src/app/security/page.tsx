@@ -214,7 +214,7 @@ export default function SecurityPage() {
                 <div className="sp-kicker">Reporting a vulnerability</div>
                 <h2>Tell us, and we will confirm we have it.</h2>
                 <p className="sc-report-p">Send what you found and enough to reproduce it. In scope: this site, the customer API, and the application behind sign-in. Please do not test against other people&rsquo;s accounts or records, do not run load or denial-of-service tests, and take no more data than the minimum that demonstrates the problem - if a single record proves it, one record is the right amount. Tell us before you tell anybody else, and we will tell you when it is fixed.</p>
-                <a className="sc-btn solid" href="#"><i className="ph ph-paper-plane-tilt" />Contact routes</a>
+                <Link className="sc-btn solid" href="/contact"><i className="ph ph-paper-plane-tilt" />Contact routes</Link>
                 <p className="sc-fine">An email address for this team is not currently listed. The button above opens the available resource.</p>
                 <div className="sc-assure">
                   <h3>Assurance, and whether a report earns anything</h3>
@@ -247,9 +247,9 @@ export default function SecurityPage() {
                 <p>What a record holds, how current each part of it is and what the platform does not hold are on the data page. What a customer may and may not do with it is in the terms.</p>
               </div>
               <div className="sc-btns">
-                <a className="sc-btn solid" href="#">What is in the data</a>
+                <Link className="sc-btn solid" href="/data">What is in the data</Link>
                 <Link className="sc-btn line" href="/terms">Terms of Service</Link>
-                <a className="sc-btn line" href="#">Privacy Policy</a>
+                <Link className="sc-btn line" href="/privacy">Privacy Policy</Link>
               </div>
             </div>
           </div>
@@ -266,7 +266,7 @@ export default function SecurityPage() {
               <p>Explore the public records, check your target segment, then choose the account or API access that fits your workflow.</p>
               <div className="cta-actions">
                 <Link className="btn-solid btn-green" href="/search">Find providers <i className="ph ph-arrow-up-right" /></Link>
-                <a className="cta-outline" href="#">Discuss your use case</a>
+                <Link className="cta-outline" href="/contact">Discuss your use case</Link>
               </div>
               <Link className="cta-ghost" href="/docs/api">Building an integration? Explore the API →</Link>
             </div>

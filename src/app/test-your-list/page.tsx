@@ -1,6 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Script from "next/script";
 import { connection } from "next/server";
+import { DarkFooter } from "@/components/DarkFooter";
+import { NewDesignHeader } from "@/components/NewDesignHeader";
+import { NewDesignCta } from "@/components/NewDesignCta";
+import { NewDesignScripts } from "@/components/NewDesignScripts";
 import Turnstile from "@/components/Turnstile";
 import { LIST_TEST_PATH } from "@/lib/listTest";
 
@@ -64,7 +69,9 @@ export default async function TestYourListPage({ searchParams }: Props) {
   const error = one((await searchParams).error);
 
   return (
-    <main>
+    <>
+    <main className="nd-home">
+      <NewDesignHeader />
       <section className="hero short">
         <div className="wrap">
           <span className="eyebrow">
@@ -192,5 +199,10 @@ export default async function TestYourListPage({ searchParams }: Props) {
         </aside>
       </section>
     </main>
+    <NewDesignCta />
+    <DarkFooter />
+    <NewDesignScripts />
+    <Script src="https://unpkg.com/@phosphor-icons/web@2.1.1" strategy="beforeInteractive" />
+    </>
   );
 }

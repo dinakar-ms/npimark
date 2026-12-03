@@ -154,14 +154,14 @@ export default function DentistsPage() {
               <p>Reference pages for people about to buy data about a profession: what the work is, how its people qualify, where they practice, and what the letters after their name mean.</p>
             </div>
             <div className="py-gl">
-              <a className="py-g" href="#"><span className="py-g-n">01</span><div><h3>What is a dentist?</h3><p>An independently licensed profession, two interchangeable degrees, nine recognized specialties.</p></div><i className="ph ph-arrow-up-right" /></a>
-              <a className="py-g" href="#"><span className="py-g-n">02</span><div><h3>What is a general dentist?</h3><p>Dentistry outside the recognized specialties - and where practice ownership sits.</p></div><i className="ph ph-arrow-up-right" /></a>
-              <a className="py-g" href="#"><span className="py-g-n">03</span><div><h3>What is an orthodontist?</h3><p>A recognized dental specialty, usually single-specialty and multi-site.</p></div><i className="ph ph-arrow-up-right" /></a>
-              <a className="py-g" href="#"><span className="py-g-n">04</span><div><h3>What is a pediatric dentist?</h3><p>A recognized specialty for children, concentrated in metropolitan group practice.</p></div><i className="ph ph-arrow-up-right" /></a>
-              <a className="py-g" href="#"><span className="py-g-n">05</span><div><h3>What does DDS stand for?</h3><p>Doctor of Dental Surgery - one of two names for the same qualification.</p></div><i className="ph ph-arrow-up-right" /></a>
-              <a className="py-g" href="#"><span className="py-g-n">06</span><div><h3>What does DMD stand for?</h3><p>Doctor of Dental Medicine - a fact about the school, not about the dentist.</p></div><i className="ph ph-arrow-up-right" /></a>
+              <Link className="py-g" href="/glossary"><span className="py-g-n">01</span><div><h3>What is a dentist?</h3><p>An independently licensed profession, two interchangeable degrees, nine recognized specialties.</p></div><i className="ph ph-arrow-up-right" /></Link>
+              <Link className="py-g" href="/glossary"><span className="py-g-n">02</span><div><h3>What is a general dentist?</h3><p>Dentistry outside the recognized specialties - and where practice ownership sits.</p></div><i className="ph ph-arrow-up-right" /></Link>
+              <Link className="py-g" href="/glossary"><span className="py-g-n">03</span><div><h3>What is an orthodontist?</h3><p>A recognized dental specialty, usually single-specialty and multi-site.</p></div><i className="ph ph-arrow-up-right" /></Link>
+              <Link className="py-g" href="/glossary"><span className="py-g-n">04</span><div><h3>What is a pediatric dentist?</h3><p>A recognized specialty for children, concentrated in metropolitan group practice.</p></div><i className="ph ph-arrow-up-right" /></Link>
+              <Link className="py-g" href="/glossary"><span className="py-g-n">05</span><div><h3>What does DDS stand for?</h3><p>Doctor of Dental Surgery - one of two names for the same qualification.</p></div><i className="ph ph-arrow-up-right" /></Link>
+              <Link className="py-g" href="/glossary"><span className="py-g-n">06</span><div><h3>What does DMD stand for?</h3><p>Doctor of Dental Medicine - a fact about the school, not about the dentist.</p></div><i className="ph ph-arrow-up-right" /></Link>
             </div>
-            <p className="py-fine"><a href="#">The whole glossary</a> covers every profession family and the credential letters that go with them.</p>
+            <p className="py-fine"><Link href="/glossary">The whole glossary</Link> covers every profession family and the credential letters that go with them.</p>
           </div>
         </section>
 
@@ -198,7 +198,7 @@ export default function DentistsPage() {
               <div className="py-final-copy">
                 <h2>Search it now, free.</h2>
                 <p>Create an account to reveal contact details, export a list, or pull the same records through the API.</p>
-                <div className="py-btns"><a className="py-btn solid" href="#">Get started</a><Link className="py-btn line" href="/lists">Browse the lists</Link></div>
+                <div className="py-btns"><Link className="py-btn solid" href="/#cta">Get started</Link><Link className="py-btn line" href="/lists">Browse the lists</Link></div>
               </div>
               <div className="py-final-img dent" aria-hidden="true"><span className="dn-final-ic"><i className="ph-duotone ph-tooth" /></span></div>
             </div>
@@ -216,7 +216,7 @@ export default function DentistsPage() {
               <p>Explore the public records, check your target segment, then choose the account or API access that fits your workflow.</p>
               <div className="cta-actions">
                 <Link className="btn-solid btn-green" href="/search">Find providers <i className="ph ph-arrow-up-right" /></Link>
-                <a className="cta-outline" href="#">Discuss your use case</a>
+                <Link className="cta-outline" href="/contact">Discuss your use case</Link>
               </div>
               <Link className="cta-ghost" href="/docs/api">Building an integration? Explore the API →</Link>
             </div>

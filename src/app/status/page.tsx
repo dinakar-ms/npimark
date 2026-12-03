@@ -173,7 +173,7 @@ export default function StatusPage() {
                 <div className="st-btns">
                   <a className="st-btn solid" href="mailto:support@npimark.com"><i className="ph ph-envelope-simple" />Write to support</a>
                   <Link className="st-btn line" href="/help">Help and FAQ</Link>
-                  <a className="st-btn line" href="#">Other ways to reach us</a>
+                  <Link className="st-btn line" href="/contact">Other ways to reach us</Link>
                 </div>
               </div>
             </div>
@@ -191,7 +191,7 @@ export default function StatusPage() {
               <p>Explore the public records, check your target segment, then choose the account or API access that fits your workflow.</p>
               <div className="cta-actions">
                 <Link className="btn-solid btn-green" href="/search">Find providers <i className="ph ph-arrow-up-right" /></Link>
-                <a className="cta-outline" href="#">Discuss your use case</a>
+                <Link className="cta-outline" href="/contact">Discuss your use case</Link>
               </div>
               <Link className="cta-ghost" href="/docs/api">Building an integration? Explore the API →</Link>
             </div>

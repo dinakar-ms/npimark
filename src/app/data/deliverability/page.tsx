@@ -1,6 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Script from "next/script";
 import { JsonLd } from "@/components/JsonLd";
+import { DarkFooter } from "@/components/DarkFooter";
+import { NewDesignHeader } from "@/components/NewDesignHeader";
+import { NewDesignCta } from "@/components/NewDesignCta";
+import { NewDesignScripts } from "@/components/NewDesignScripts";
 import { type Run, margin, measuredOn, percent, tierLabel } from "@/lib/deliverability";
 import { deliverability } from "@/lib/deliverabilityApi";
 import { siteUrl, socialCard } from "@/lib/site";
@@ -125,7 +130,9 @@ export default async function DeliverabilityPage() {
   const perTier = method?.per_tier ?? latest?.per_tier_target ?? null;
 
   return (
-    <main>
+    <>
+    <main className="nd-home">
+      <NewDesignHeader />
       <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -405,5 +412,10 @@ export default async function DeliverabilityPage() {
         </div>
       </section>
     </main>
+    <NewDesignCta />
+    <DarkFooter />
+    <NewDesignScripts />
+    <Script src="https://unpkg.com/@phosphor-icons/web@2.1.1" strategy="beforeInteractive" />
+    </>
   );
 }

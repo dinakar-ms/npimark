@@ -70,7 +70,7 @@ export default function AboutPage() {
                   <p className="sp-sub">There are 9,539,757 provider records in the platform today, individuals and organizations, and search is open without an account - so the fastest way to judge any of this is to look up somebody you already know.</p>
                   <div className="ab-btns">
                     <Link className="ab-btn solid" href="/search"><i className="ph ph-magnifying-glass" />Search the records</Link>
-                    <a className="ab-btn ghost" href="#">What is in the data</a>
+                    <Link className="ab-btn ghost" href="/data">What is in the data</Link>
                     <Link className="ab-btn ghost" href="/why-npi-mark">Why this rather than the alternatives</Link>
                   </div>
                 </div>
@@ -114,7 +114,7 @@ export default function AboutPage() {
               <div className="sp-kicker">The principle</div>
               <h2>Know what you are using. Know where to go next.</h2>
               <p>A useful provider database helps you make the next decision: who fits your criteria, which information is available, and what access your team needs. These principles guide that experience.</p>
-              <p className="ab-fine">How each of these is enforced, and what a buyer{"'"}s security review asks about, is on <a href="#">security and trust</a>.</p>
+              <p className="ab-fine">How each of these is enforced, and what a buyer{"'"}s security review asks about, is on <Link href="/security">security and trust</Link>.</p>
             </div>
             <ol className="ab-steps">
               <li><span className="ab-step-n">1</span><div><h3>Start with identity and context</h3><p>Use NPI, specialty and practice location to find the right providers. Review available affiliations and field sources before adding a record to your workflow.</p></div></li>
@@ -161,7 +161,7 @@ export default function AboutPage() {
             <div className="ab-touch">
               <div className="ab-touch-head">
                 <h2>Getting in touch.</h2>
-                <p>Four routes, each for one thing: plans and contracts, support for customers, privacy and removal requests, and security reports. The <a href="#">contact page</a> lists them with what each is for.</p>
+                <p>Four routes, each for one thing: plans and contracts, support for customers, privacy and removal requests, and security reports. The <Link href="/contact">contact page</Link> lists them with what each is for.</p>
               </div>
               <div className="ab-routes">
                 <div className="ab-route"><i className="ph-duotone ph-currency-circle-dollar" /><h3>Sales and plans</h3><p>Prices, what a plan includes, contract terms, and access to provider-matched home address and cell phone, which is contract-only.</p></div>
@@ -170,7 +170,7 @@ export default function AboutPage() {
                 <div className="ab-route"><i className="ph-duotone ph-bug" /><h3>Security reports</h3><p>A vulnerability in the site, the API or the application. Tell us what you found and how to reproduce it, and we will confirm we have it.</p></div>
               </div>
               <div className="ab-btns">
-                <a className="ab-btn solid" href="#">Contact us</a>
+                <Link className="ab-btn solid" href="/contact">Contact us</Link>
                 <Link className="ab-btn line" href="/report-a-problem">Remove my information</Link>
               </div>
             </div>
@@ -189,7 +189,7 @@ export default function AboutPage() {
               <p>Explore the public records, check your target segment, then choose the account or API access that fits your workflow.</p>
               <div className="cta-actions">
                 <Link className="btn-solid btn-green" href="/search">Find providers <i className="ph ph-arrow-up-right" /></Link>
-                <a className="cta-outline" href="#">Discuss your use case</a>
+                <Link className="cta-outline" href="/contact">Discuss your use case</Link>
               </div>
               <Link className="cta-ghost" href="/docs/api">Building an integration? Explore the API →</Link>
             </div>

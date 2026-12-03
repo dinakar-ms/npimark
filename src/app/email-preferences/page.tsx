@@ -1,5 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Script from "next/script";
+import { DarkFooter } from "@/components/DarkFooter";
+import { NewDesignHeader } from "@/components/NewDesignHeader";
+import { NewDesignCta } from "@/components/NewDesignCta";
+import { NewDesignScripts } from "@/components/NewDesignScripts";
 
 /**
  * Where the "stop these emails" link in an allowance warning or a saved-search digest lands.
@@ -62,7 +67,9 @@ export default async function EmailPreferencesPage({ searchParams }: Props) {
   if (state === "off" || state === "on") {
     const off = state === "off";
     return (
-      <main className="wrap app-main">
+      <>
+      <main className="wrap app-main nd-home">
+        <NewDesignHeader />
         <div className="eyebrow rule">Email preferences</div>
         <h1 style={{ fontSize: "clamp(1.5rem, 3vw, 2rem)" }}>
           {off ? "That is switched off." : "That is switched back on."}
@@ -86,11 +93,18 @@ export default async function EmailPreferencesPage({ searchParams }: Props) {
           <Link href="/app">Go to your account</Link>
         </p>
       </main>
+      <NewDesignCta />
+      <DarkFooter />
+      <NewDesignScripts />
+      <Script src="https://unpkg.com/@phosphor-icons/web@2.1.1" strategy="beforeInteractive" />
+      </>
     );
   }
 
   return (
-    <main className="wrap app-main">
+    <>
+    <main className="wrap app-main nd-home">
+      <NewDesignHeader />
       <div className="eyebrow rule">Email preferences</div>
       <h1 style={{ fontSize: "clamp(1.5rem, 3vw, 2rem)" }}>Stop {what}?</h1>
       <p className="lede">
@@ -119,5 +133,10 @@ export default async function EmailPreferencesPage({ searchParams }: Props) {
         </p>
       )}
     </main>
+    <NewDesignCta />
+    <DarkFooter />
+    <NewDesignScripts />
+    <Script src="https://unpkg.com/@phosphor-icons/web@2.1.1" strategy="beforeInteractive" />
+    </>
   );
 }

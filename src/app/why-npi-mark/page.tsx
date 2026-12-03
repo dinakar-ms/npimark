@@ -114,8 +114,8 @@ export default function WhyNpiMarkPage() {
                 <h3>Use the same sample to compare every vendor.</h3>
                 <p>Choose a representative set of NPIs. Check specialty matches, current practice locations, affiliations, contact availability, source dates, permitted uses, API limits and total cost for your expected workflow. Coverage and rights vary by product and contract.</p>
                 <div className="wy-btns">
-                  <a className="wy-btn solid" href="#">Discuss your requirements</a>
-                  <a className="wy-btn line" href="#">Review NPImark data coverage</a>
+                  <Link className="wy-btn solid" href="/contact">Discuss your requirements</Link>
+                  <Link className="wy-btn line" href="/data">Review NPImark data coverage</Link>
                   <Link className="wy-btn line" href="/pricing">See plans and allowances</Link>
                 </div>
               </div>
@@ -134,7 +134,7 @@ export default function WhyNpiMarkPage() {
               <article className="wy-b b3"><span className="wy-b-ic"><i className="ph-duotone ph-envelope-simple-open" /></span><h3>Contact details metered and audited</h3><p>A work email is opened one record at a time against an allowance and written to an audit log. Home address and cell phone are contract-only, matched to the named provider, and never in an export or a list. You can see what your own team did, and so can we.</p></article>
               <article className="wy-b b4"><span className="wy-b-ic"><i className="ph-duotone ph-buildings" /></span><h3>The organizations, and who runs them</h3><p>Certified facilities with beds, ownership, chain and published ratings, the systems above them, and the named people who run them by role - counted in public, named for signed-in customers. This is the part a registry download does not contain and a generic database was never built for.</p></article>
               <article className="wy-b b5"><span className="wy-b-ic"><i className="ph-duotone ph-plugs-connected" /></span><h3>An API and an append tool, not a file drop</h3><p>Ask the question you have today rather than the one you anticipated when a file was cut. Append your own list and get the identifier, specialty, location and standing back against your own rows. Exports exist, with an allowance, for work that genuinely needs a file.</p></article>
-              <article className="wy-b b6"><span className="wy-b-ic"><i className="ph-duotone ph-pill" /></span><h3>What they do, not only who they are</h3><p>The procedures a provider billed, code by code, and the drugs they prescribed, by brand and by generic — from published Medicare data for 2024. Searchable by name rather than by code, so {'"'}total knee replacement{'"'} and {'"'}Eliquis{'"'} are queries. It is Medicare fee-for-service only and covers about one in four clinicians nationally, and far more of the specialties that bill it most, which is less than a claims license and a great deal more than a specialty label. <a href="#">The limits are published</a>, per specialty, rather than discovered.</p></article>
+              <article className="wy-b b6"><span className="wy-b-ic"><i className="ph-duotone ph-pill" /></span><h3>What they do, not only who they are</h3><p>The procedures a provider billed, code by code, and the drugs they prescribed, by brand and by generic — from published Medicare data for 2024. Searchable by name rather than by code, so {'"'}total knee replacement{'"'} and {'"'}Eliquis{'"'} are queries. It is Medicare fee-for-service only and covers about one in four clinicians nationally, and far more of the specialties that bill it most, which is less than a claims license and a great deal more than a specialty label. <Link href="/pricing">The limits are published</Link>, per specialty, rather than discovered.</p></article>
               <article className="wy-b b7"><span className="wy-b-ic"><i className="ph-duotone ph-chart-bar" /></span><h3>Coverage you can check before you buy</h3><p>Counts per specialty and per state are published on the list pages - records, with a work email, with a trusted-tier email, with a practice phone. Check your own segment rather than taking a national total on trust.</p></article>
             </div>
             <div className="wy-live">
@@ -271,7 +271,7 @@ export default function WhyNpiMarkPage() {
                 <p>Search is open without an account and without a conversation. Look up people whose details you can verify, check the confirmed date on each field, and decide from that rather than from this page.</p>
                 <div className="wy-btns">
                   <Link className="wy-btn solid" href="/search"><i className="ph ph-magnifying-glass" />Search providers</Link>
-                  <a className="wy-btn line" href="#">What is in the data</a>
+                  <Link className="wy-btn line" href="/data">What is in the data</Link>
                   <Link className="wy-btn line" href="/pricing">Pricing</Link>
                 </div>
               </div>
@@ -291,7 +291,7 @@ export default function WhyNpiMarkPage() {
               <p>Explore the public records, check your target segment, then choose the account or API access that fits your workflow.</p>
               <div className="cta-actions">
                 <Link className="btn-solid btn-green" href="/search">Find providers <i className="ph ph-arrow-up-right" /></Link>
-                <a className="cta-outline" href="#">Discuss your use case</a>
+                <Link className="cta-outline" href="/contact">Discuss your use case</Link>
               </div>
               <Link className="cta-ghost" href="/docs/api">Building an integration? Explore the API →</Link>
             </div>
